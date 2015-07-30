@@ -6,4 +6,4 @@ Right now, there's nothing here, but it will accumulate more stuff later.
 
 [Here is our rolling roadmap.](https://github.com/lewismcgeary/VocabBuilder/wiki/roadmap)
 
-[Company Name Scribble Pad](https://github.com/lewismcgeary/VocabBuilder/companynamescribbles)
+[Company Name Scribble Pad](https://github.com/lewismcgeary/VocabBuilder/wiki/companynamescribbles)
