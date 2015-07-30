@@ -1,6 +1,4 @@
 Crafted from pixels
-<br>McGeary something?
-
-McGeary Bros
-
-The Brothers McGeary
+<br>* McGeary something?
+<br>* McGeary Bros
+<br>* The Brothers McGeary
